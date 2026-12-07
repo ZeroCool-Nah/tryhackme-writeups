@@ -22,7 +22,7 @@ tryhackme-writeups/
 │
 ├── README.md
 │
-├── linux-fundamentals/
+├── Airplane/
 ├── intro-to-lan/
 ├── what-is-networking/
 ├── security-misconfiguration/
